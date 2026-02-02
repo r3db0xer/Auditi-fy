@@ -35,11 +35,6 @@ The project demonstrates:
 Typical files included:
 
 - `Master.py` – Main graphical controller  
-- `gui_launcher.py` – Optional safer GUI launcher  
-- `active_scan.py` – Active Wi-Fi scanning  
-- `passive_scan.py` – Passive Wi-Fi monitoring  
-- Various educational security testing modules  
-- `output/` – Folder where logs and results are saved  
 
 ---
 
