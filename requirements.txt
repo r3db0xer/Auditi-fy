@@ -1,0 +1,14 @@
+# Core runtime
+scapy>=2.5.0
+netifaces>=0.11.0
+psutil>=5.9.0
+requests>=2.31.0
+colorama>=0.4.6
+termcolor>=2.4.0
+
+# Optional: only if you use tshark/pcap parsing via Python
+pyshark>=0.6
+
+# Notes:
+# - tkinter is part of Python stdlib on Linux; install via apt if missing.
+# - argparse, subprocess are stdlib (do not add them here).
