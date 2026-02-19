@@ -54,7 +54,7 @@ def main():
     parser.add_argument("ssid", help="SSID to crack")
     args = parser.parse_args()
 
-    log_file = "/home/pcso/.local/lib/wifi/crackit.log"
+    log_file = "/tmp/crackit.log"
 
     # Ensure the log file exists or create it
     create_log_file(log_file)
